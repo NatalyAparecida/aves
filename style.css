@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #174e20;
+}
+
+.page {
+    width: 90%;
+    margin: auto;
+    background: rgb(248, 248, 248);
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 400px;
+}
+
+/* ESQUERDA */
+.left {
+    position: relative;
+}
+
+.bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bird {
+    position: absolute;
+    width: 250px;
+    bottom: -30px;
+    left: 30px;
+}
+
+/* DIREITA */
+.right {
+    padding: 60px;
+    background: #f4efe9;
+}
+
+.right h1 {
+    font-size: 40px;
+}
+
+.right span {
+    color: orange;
+}
+
+button {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* MEIO */
+.middle {
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.middle .text {
+    width: 50%;
+}
+
+/* IMAGEM GRANDE */
+.image-section {
+    background: url("../img/natureza.jpg") center/cover no-repeat;
+    height: 300px;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.destaque {
+    border: 2px solid orange;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .middle .text {
+        width: 100%;
+    }
+}
